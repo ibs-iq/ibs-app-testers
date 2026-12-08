@@ -1,218 +1,263 @@
 [
-  {
-    "id": "anna",
-    "platform": "android",
-    "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
-    "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
-  },
-  {
-    "id": "malik",
-    "platform": "android",
-    "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
-    "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
-  },
-  {
-    "id": "layla",
-    "platform": "android",
-    "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
-    "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
-    "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
-  },
-  {
-    "id": "kenji",
-    "platform": "android",
-    "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
-    "goal": "Finish the main task in short sessions, leaving the app and coming back.",
-    "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
-  },
-  {
-    "id": "grace",
-    "platform": "android",
-    "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
-    "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
-  },
-  {
-    "id": "lucia",
-    "platform": "android",
-    "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
-    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
-    "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
-  },
-  {
-    "id": "ravi",
-    "platform": "android",
-    "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-    "goal": "Understand what the app is for and finish one task without English.",
-    "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
-  },
-  {
-    "id": "olga",
-    "platform": "android",
-    "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
-    "goal": "Go through every settings screen and check that each label fits.",
-    "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
-  },
-  {
-    "id": "felipe",
-    "platform": "android",
-    "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
-    "goal": "Get to the main feature as fast as possible and use it twice in a row.",
-    "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
-  },
-  {
-    "id": "mehmet",
-    "platform": "android",
-    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
-    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
-    "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
-  },
-  {
-    "id": "clara",
-    "platform": "ios",
-    "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
-    "goal": "Explore the app and judge whether it is worth paying for.",
-    "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
-  },
-  {
-    "id": "jonas",
-    "platform": "ios",
-    "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
-    "goal": "Complete the main task, then try to break it with odd inputs.",
-    "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
-  },
-  {
-    "id": "noah",
-    "platform": "ios",
-    "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
-    "goal": "Do the main task quickly between two meetings.",
-    "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
-  },
-  {
-    "id": "yuki",
-    "platform": "ios",
-    "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
-    "goal": "Explore everything and decide whether she would recommend it to a friend.",
-    "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
-  },
-  {
-    "id": "amira",
-    "platform": "ios",
-    "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
-    "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
-    "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
-  },
-  {
-    "id": "mateo",
-    "platform": "ios",
-    "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
-    "goal": "Use the main feature, leave the app in the middle of it, then come back.",
-    "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
-  },
-  {
-    "id": "sven",
-    "platform": "ios",
-    "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
-    "goal": "Complete one task: every button must stay readable and reachable.",
-    "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
-  },
-  {
-    "id": "giulia",
-    "platform": "ios",
-    "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
-    "goal": "Read every screen, including the fine print, and check that no text is cut off.",
-    "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
-  },
-  {
-    "id": "minjun",
-    "platform": "ios",
-    "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
-    "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
-    "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
-  },
-  {
-    "id": "wei",
-    "platform": "ios",
-    "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
-    "goal": "Complete the main task and check translations, dates and number formats.",
-    "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
-  },
-  {
-    "id": "tom",
-    "platform": "web",
-    "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
-    "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
-  },
-  {
-    "id": "amelie",
-    "platform": "web",
-    "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-    "goal": "Understand the main offer and compare the options before deciding.",
-    "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
-  },
-  {
-    "id": "lena",
-    "platform": "web",
-    "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-    "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
-    "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
-  },
-  {
-    "id": "arjun",
-    "platform": "web",
-    "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
-    "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
-    "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+ {
+  "id": "ali",
+  "platform": "android",
+  "profile": "طالب جامعي من بغداد، 22 سنة، أول مرة يستخدم تطبيق شحن، يقرأ بسرعة.",
+  "goal": "S01 Registration: create a NEW account with your phone (fixed test code), finish every sign-up step, reach the home screen, sign out, then sign in again with the password you set.",
+  "phone": "+9647700000101",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
   }
+ },
+ {
+  "id": "zainab",
+  "platform": "ios",
+  "profile": "موظفة، 35 سنة، كانت زبونة بالتطبيق القديم (جياساز)، صبورة لكن تتضايق من الرسائل الغامضة.",
+  "goal": "S02 Sign-in: sign in with the MIGRATED account (temporary password), go through the forced new-password screen, use the app; then on +9647700000124 use 'forgot password' end to end (fixed code) and set the new password given in test-data.",
+  "phone": "+9647700000114",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone SE (3rd generation)",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "omar",
+  "platform": "android",
+  "profile": "صاحب محل ملابس، 30 سنة، يتسوق من شي إن كثيراً ويهمه السعر بالدينار.",
+  "goal": "S03 Shopping: open SHEIN inside the app, browse, open 2-3 products with different sizes/colours, add them to the IBS cart, check every IQD price and the cart total.",
+  "phone": "+9647700000112",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.15,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "huda",
+  "platform": "ios",
+  "profile": "معلمة، 40 سنة، تدفع من المحفظة وتريد تعرف بالضبط شنو ينخصم.",
+  "goal": "S04 Checkout: add 1-2 products to the cart (any store in the app), go to checkout, check the address step, coupon field, deposit vs full payment from the wallet, confirm ONE order paid from the wallet, then check the order page and that the wallet balance went down by exactly the shown amount.",
+  "phone": "+9647700000122",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "karim",
+  "platform": "android",
+  "profile": "تاجر صغير، 45 سنة، عنده عدة شحنات بمراحل مختلفة ويستخدم التابلت.",
+  "goal": "S07 Shipments: open «شحناتي», check each shipment (stages, tracking, boxes, price), then for an arrived shipment choose delivery to an address or office pickup, and pay one shipment from the wallet if the app offers it; check every amount.",
+  "phone": "+9647700000111",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel Tablet, Android 14",
+   "profile": "pixel_tablet",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "sara",
+  "platform": "ios",
+  "profile": "Expat living in Baghdad, 29, uses the app in ENGLISH only, dark mode.",
+  "goal": "S10 English: switch/keep the app in English, use the shipping calculator, find your customer code and the virtual warehouse addresses (copy one), open your arrived shipment; report any Arabic text left in the English UI, wrong direction (RTL in English) or untranslated errors.",
+  "phone": "+9647700000118",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "ahmad",
+  "platform": "android",
+  "profile": "رجل كبير بالعمر، 62 سنة، يستخدم خط كبير وشاشة صغيرة، بطيء بالكتابة.",
+  "goal": "S08 Addresses: add a delivery address (governorate, main area from the list, landmark), add a second one, set default, edit and delete one; check the area list, required fields and error messages on this small screen with large text.",
+  "phone": "+9647700000117",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Small phone, Android 11",
+   "profile": "Nexus 5",
+   "android_api": 30,
+   "font_scale": 1.3,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "noor",
+  "platform": "ios",
+  "profile": "ربة بيت، 33 سنة، محفظتها فارغة وتريد تشحنها.",
+  "goal": "S06 Wallet top-up: open the wallet, try every top-up method shown (card payment with the QiCard SANDBOX test card only if the sandbox page itself shows test cards — otherwise stop at the card page; bank/ZainCash/FIB transfer with receipt upload using a photo from the simulator library). Check the transactions list («معاملاتي») and amounts. Never type a real card.",
+  "phone": "+9647700000113",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Plus",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "yousif",
+  "platform": "android",
+  "profile": "شاب مستعجل، 25 سنة، نته ضعيف ويضغط الأزرار أكثر من مرة.",
+  "goal": "S13 Hard cases: on this flaky network, double-tap submit buttons (save address, confirm order, pay), type wrong inputs (letters in phone, empty required fields, too long text, Arabic digits in numbers), go back in the middle of steps; report double submits, spinners that never end and errors without a message.",
+  "phone": "+9647700000122",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 4, Android 11, flaky network",
+   "profile": "pixel_4",
+   "android_api": 30,
+   "font_scale": 1.0,
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "maryam",
+  "platform": "android",
+  "profile": "متقاعدة، 58 سنة، تستخدم خط كبير جداً وتحتاج مساعدة دائماً.",
+  "goal": "S11 Help: open notifications, the support chat (send a test message that says it is an automated test), the usage guide («دليل الاستخدام») and FAQ, contact info; check everything is readable at 200% font and nothing is cut or overlapping.",
+  "phone": "+9647700000121",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14, 200% font",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 2.0,
+   "theme": "light",
+   "increase_contrast": true
+  }
+ },
+ {
+  "id": "hasan",
+  "platform": "ios",
+  "profile": "مهندس، 38 سنة، يدقق بالإعدادات والخصوصية.",
+  "goal": "S12 Account: edit the profile, switch language to English and back to Arabic, switch light/dark («ليلي»), check privacy/terms pages, then DELETE this (empty) account from the app and confirm you are signed out and cannot sign in again.",
+  "phone": "+9647700000115",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16e",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "rasha",
+  "platform": "android",
+  "profile": "طالبة دراسات عليا، 27 سنة، تريد ترسل وثائق لخارج العراق.",
+  "goal": "S09 International mail («البريد الدولي»): find the service, read its info, start a new outbound request (destination country, contents, weight/size), check the price shown and every step; if the service is switched off, check the message is clear.",
+  "phone": "+9647700000119",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "adam",
+  "platform": "ios",
+  "profile": "Business owner, 50, new to the app, very large text, explores everything in English.",
+  "goal": "S14 Free exploration (English): explore every tab and screen like a first-time customer, try the main actions you find, and report anything broken, confusing, cut off or untranslated.",
+  "phone": "+9647700000116",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro Max",
+   "ios": 18,
+   "text_size": "extra-extra-extra-large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "layth",
+  "platform": "android",
+  "profile": "موظف حكومي، 41 سنة، زبون جديد يستكشف التطبيق قبل أول طلب.",
+  "goal": "S14 Free exploration (Arabic): explore every tab and screen, the stores list («تسوق الآن»), the calculator and the guide, try the main actions, and report anything broken, confusing, unclear Arabic (must be correct simple فصحى) or not mirrored right-to-left.",
+  "phone": "+9647700000120",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 5, Android 12",
+   "profile": "pixel_5",
+   "android_api": 31,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ }
 ]

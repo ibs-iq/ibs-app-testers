@@ -11,7 +11,16 @@ FW=$2; [ "$FW" = auto ] && FW=$(bash "$ROOT/scripts/build/detect.sh")
 echo "Framework: $FW"
 q() { "$@" >>"$LOG" 2>&1; }
 fail() { echo "::error::iOS build failed ($FW): see the encrypted build log"; exit 1; }
-npm_install() { [ -f package.json ] && { q npm ci || q npm install; }; return 0; }
+# pnpm workspace (a pnpm-lock.yaml at the repo root, e.g. apps/mobile of a monorepo): install the app and what it
+# needs from the root with the lockfile; otherwise npm as before.
+npm_install() {
+  local top; top=$(git rev-parse --show-toplevel 2>/dev/null || true)
+  if [ -n "$top" ] && [ -f "$top/pnpm-lock.yaml" ] && [ -f package.json ]; then
+    local name; name=$(node -p "require('./package.json').name")
+    q corepack enable && (cd "$top" && q pnpm install --frozen-lockfile --filter "${name}...") || fail
+    return 0
+  fi
+  [ -f package.json ] && { q npm ci || q npm install; }; return 0; }
 # xcodebuild for the Simulator, arm64 only (hosted Macs are Apple Silicon: twice
 # as fast, and no Swift compiler crash on x86_64 slices of some pods)
 xcbuild() {  # $1 = folder holding the .xcworkspace / .xcodeproj
