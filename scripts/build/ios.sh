@@ -21,6 +21,7 @@ npm_install() {
     return 0
   fi
   [ -f package.json ] && { q npm ci || q npm install; }; return 0; }
+# Signed to run locally (ad hoc, "-"): an unsigned app gets no Keychain on the Simulator (expo-secure-store fails).
 # xcodebuild for the Simulator, arm64 only (hosted Macs are Apple Silicon: twice
 # as fast, and no Swift compiler crash on x86_64 slices of some pods)
 xcbuild() {  # $1 = folder holding the .xcworkspace / .xcodeproj
@@ -36,7 +37,7 @@ print(base if base in sc else sc[0])" "$c")}
   echo "Scheme: $s"
   q xcodebuild "$@" -scheme "$s" -configuration "${IOS_CONFIGURATION:-Release}" -sdk iphonesimulator \
     -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" \
-    EXCLUDED_ARCHS=x86_64 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO ${BUILD_ARGV[@]+"${BUILD_ARGV[@]}"} build || fail
+    EXCLUDED_ARCHS=x86_64 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= ${BUILD_ARGV[@]+"${BUILD_ARGV[@]}"} build || fail
   OUT=$(find "$RUNNER_TEMP/dd/Build/Products" -maxdepth 2 -path '*iphonesimulator/*.app' -not -name '*Tests*' | head -1)
 }
 
