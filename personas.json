@@ -1355,5 +1355,24 @@
    "text_size": "large",
    "theme": "light"
   }
+ },
+ {
+  "id": "lifecycle2",
+  "platform": "android",
+  "profile": "زبون عادي، 40 سنة، يتابع شحنته لحد ما توصله.",
+  "goal": "R5-S05 Full delivery cycle with live staff: you have 2 arrived shipments. At the START choose delivery to your address for the first one and pay it from the wallet; leave the second as delivery with cash on delivery. Staff work at the same time: within about 8 minutes they hand the first to the courier and about 4 minutes later mark it delivered; about 12 minutes in the second follows. Keep checking «شحناتي», each shipment, «وصولات التسليم», the notifications and the wallet every 2 minutes (use `sleep 60` between checks) for up to 25 minutes. Report each state you saw with the time, the delivery note(s), what you owed for the cash one, and anything that did not update.",
+  "phone": "+9647700000128",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14 (rerun)",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.15,
+   "theme": "light"
+  }
  }
 ]
