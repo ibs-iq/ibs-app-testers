@@ -259,5 +259,303 @@
    "font_scale": 1.0,
    "theme": "light"
   }
+ },
+ {
+  "id": "mustafa",
+  "platform": "android",
+  "profile": "موظف مبيعات، 31 سنة، طلب من شي إن والموظف سعّر طلبه.",
+  "goal": "R2-S01 Priced shop order: in «طلباتي» find the order that is priced and waiting for you (status quoted / بانتظار التأكيد), read every line, choose deposit, pay it from the wallet, check the order page and the wallet change. Re-check AT-05 (a «تقريب» line makes the lines add up to the total) and AT-06 (a wrong coupon code like WRONG123 is refused).",
+  "phone": "+9647700000112",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "salma",
+  "platform": "ios",
+  "profile": "مهندسة، 34 سنة، طلبها وصل بس بيه قطعة ناقصة وقطعة غير متوفرة.",
+  "goal": "R2-S02 Arrived order with problems: open the shop order that has arrived (one item was unavailable and refunded, one is missing from the parcel). Check what the app tells you for each item (reason, refund to the wallet, status), the remainder to pay on delivery, and that the wallet statement «معاملاتي» shows the refund(s) with the right amounts. Do not pay the remainder.",
+  "phone": "+9647700000112",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "waleed",
+  "platform": "ios",
+  "profile": "صيدلاني، 39 سنة، يحب الدفع بالبطاقة.",
+  "goal": "R2-S03 Card payment: top up the wallet by card (QiCard SANDBOX) with 25,000. On the QiCard page use ONLY a test card that the page itself shows, or the sandbox card from QiCard's public docs if the page shows a 'test card' hint; never invent a number. Finish or cancel the payment, come back to the app and check the result screen, the wallet balance and «معاملاتي». Also try the back button / closing the card page in the middle and check the app's state.",
+  "phone": "+9647700000113",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "sajjad",
+  "platform": "ios",
+  "profile": "طالب، 21 سنة، يدور على الخصومات.",
+  "goal": "R2-S04 Coupons: on your arrived shipment and on a shop cart, try the test coupons IBSTEST5K (5,000 off), IBSTESTDEL (free delivery, shipments) and IBSTEST10 (10% off, shop), plus a wrong code; check each discount line, the new total, and that a coupon for the wrong service is refused with a clear message. Pay nothing; remove the coupons at the end if the app lets you.",
+  "phone": "+9647700000122",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone SE (3rd generation)",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "dalia",
+  "platform": "android",
+  "profile": "ربة بيت، 44 سنة، شحنتها بعدة صناديق ووصلت على دفعتين.",
+  "goal": "R2-S05 Boxes: open the shipment with 3 boxes and the one that arrived split in two parts (code ending /2 for the part still on the way). Check box codes (‎-01, -02...), weights, price per shipment, which part arrived and which is pending, and whether the app explains the split clearly.",
+  "phone": "+9647700000116",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.3,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "abbas",
+  "platform": "android",
+  "profile": "تاجر، 47 سنة، عنده عدة شحنات واصلة ويريد يستلمها مرة وحدة.",
+  "goal": "R2-S06 Several shipments at once: select several arrived shipments together (if the app allows), ask for delivery to one address, and pay them from the wallet in one step; check the total, the delivery fee (once or per shipment), the wallet change, and each shipment's new state.",
+  "phone": "+9647700000111",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "hussein",
+  "platform": "android",
+  "profile": "عامل، 52 سنة، عليه دين على حسابه ورصيده ما يكفي.",
+  "goal": "R2-S07 Debt: your account owes 30,000. Check how the wallet shows it, try to pay your arrived shipment from the wallet, see what happens when the balance is not enough (top-up offered? amount needed?), and start a top-up in the middle without finishing a real payment. Re-check AT-13 (address card buttons fit) and AT-20 (keyboard does not hide the sign-in button).",
+  "phone": "+9647700000120",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Small phone, Android 11",
+   "profile": "Nexus 5",
+   "android_api": 30,
+   "font_scale": 1.3,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "israa",
+  "platform": "android",
+  "profile": "معلمة متقاعدة، 60 سنة، تفتح التطبيق من الإشعارات.",
+  "goal": "R2-S08 Notifications: open «الإشعارات», tap the shipment-arrival notifications and every other kind you find; each must open the right screen (the right shipment), the back button must return correctly, read / unread must update. Check the bell badge count.",
+  "phone": "+9647700000121",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 5, Android 12, 200% font",
+   "profile": "pixel_5",
+   "android_api": 31,
+   "font_scale": 2.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "kadhim",
+  "platform": "android",
+  "profile": "محامي، 45 سنة، دقيق بالأمان.",
+  "goal": "R2-S09 Sign-in security: (1) sign in to +9647700000114 with its temporary password: it has EXPIRED, check the message tells you what to do (forgot password). (2) On +9647700000123 type a wrong password 6 times, check the lock message and how long; then the right password must work again after the wait or the app must say when. Do not use forgot-password on 0123.",
+  "phone": "+9647700000114",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.0,
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "hiba",
+  "platform": "ios",
+  "profile": "مصممة، 29 سنة، تغيّر كلمة المرور كل فترة.",
+  "goal": "R2-S10 Change password inside the account: change the password from the account settings (the WhatsApp code is the fixed test code), set the new password given in test-data, sign out and sign in with it. Check the rules shown in the field (8+, letters and English digits; Arabic digits refused) with a weak one first.",
+  "phone": "+9647700000117",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16e",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "ammar",
+  "platform": "ios",
+  "profile": "مغترب راجع للخارج، 36 سنة، يريد يسد حسابه وبيه رصيد.",
+  "goal": "R2-S11 Deletion request with a balance: try to delete the account; it still has money in the wallet, so the app must explain it and offer a deletion request to the staff. File the request and check what the account shows afterwards (pending request, can you still sign in, can you cancel it).",
+  "phone": "+9647700000118",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Plus",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "zahraa",
+  "platform": "ios",
+  "profile": "طالبة جامعية، 23 سنة، تسأل كثير بالمحادثة.",
+  "goal": "R2-S12 Chat: open the support chat, read and answer the «مساعد IBS» consent (accept it once, ask a simple question about shipping prices, then ask to talk to a human employee). Check the replies are in correct Arabic, the switch to a human is clear, and messages stay after leaving and coming back. Say in every message that this is an automated test.",
+  "phone": "+9647700000119",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro Max",
+   "ios": 18,
+   "text_size": "extra-large",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "ruqaya",
+  "platform": "android",
+  "profile": "صاحبة مشروع، 33 سنة، ترسل هدايا لبريطانيا.",
+  "goal": "R2-S13 International mail after pricing: your «البريد الدولي» request was received at the office and priced (45,000). Open it, check the weight, price and status, pay it from the wallet, and check the wallet change and the request's new state. Re-check AT-10, AT-11 and AT-33 on a NEW request form (wrong phone named, destination / phone code, back asks before discarding) without sending it.",
+  "phone": "+9647700000124",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "rana",
+  "platform": "android",
+  "profile": "طالبة، 20 سنة، نتها ينقطع كثير.",
+  "goal": "R2-S14 Network drops: on this flaky network, add a delivery address, start a top-up request and an international-mail draft; when a request hangs or fails, go back, leave the app (home) and open it again; check nothing was saved twice, no half-saved item is left, and every failure shows a message with retry.",
+  "phone": "+9647700000101",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 4, Android 11, flaky network",
+   "profile": "pixel_4",
+   "android_api": 30,
+   "font_scale": 1.0,
+   "theme": "light",
+   "network": "flaky"
+  }
+ },
+ {
+  "id": "checka",
+  "platform": "android",
+  "profile": "مدقق جودة، 35 سنة، يعيد فحص الإصلاحات واحد واحد.",
+  "goal": "R2-RECHECK-A (Arabic, Android): re-check the fixes of round 1, each one OK / STILL BROKEN with a screenshot: AT-02 (top-up amount hint «مثلاً 25,000» and the missing field named), AT-03 (transfer without receipt: message), AT-08 (pay with delivery and no address asks for the address), AT-09 (shipment list vs details amount), AT-14 (letters refused in weight / phone), AT-15 (calculator flat price «60,000 د.ع»), AT-16 (calculator: weight field does not jump), AT-17 (guide «12 شرحاً»), AT-19 (bottom bar does not cover the last card), AT-21 (banner shimmer), AT-22 (OTP boxes order, if you reach a code screen), AT-25 (44pt targets), AT-31 (collector without address), AT-32 (texts), AT-18 («فى العراق» tab text).",
+  "phone": "+9647700000102",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "checken",
+  "platform": "ios",
+  "profile": "QA reviewer, 32, checks the English app on iPhone.",
+  "goal": "R2-RECHECK-EN (English, iPhone): switch the app to English (close and reopen if the app asks), then re-check each fix OK / STILL BROKEN with a screenshot: AT-01 (back arrow points left, whole layout LTR, or a clear 'close and reopen' message), AT-29 (no Arabic left: store, wallet entries, country names, 'International Mail' naming), AT-24 (VoiceOver back labels), AT-26 (legal pages dark), AT-27 (confirmation after saving the profile), AT-12 (keyboard does not hide fields on the profile and address forms), AT-34 (chat back button / floating button).",
+  "phone": "+9647700000103",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "dark"
+  }
  }
 ]

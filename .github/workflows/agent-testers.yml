@@ -339,6 +339,11 @@ jobs:
             echo "- Migrated account +9647700000114: temporary password Tmp${OTP}Ibs (works once; then set the new password Ibs${OTP}New)"
             echo "- New accounts you create (+9647700000101 ... +9647700000108): password Ibs${OTP}Test"
             echo "- Forgot-password test on +9647700000124: set the new password Ibs${OTP}Test2"
+            echo "- Round 2: +9647700000124 now has the password Ibs${OTP}Test2 (changed in round 1)"
+            echo "- Round 2: +9647700000101, +9647700000102, +9647700000103: password Ibs${OTP}Test"
+            echo "- Round 2: the migrated account +9647700000114's temporary password Tmp${OTP}Ibs has EXPIRED (expected refusal)"
+            echo "- Round 2: change-password test on +9647700000117: new password Ibs${OTP}New2"
+            echo "- Round 2: test coupons IBSTEST5K (5,000 off), IBSTESTDEL (free delivery, shipments), IBSTEST10 (10% shop)"
           } > briefs/test-data.md
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
@@ -481,6 +486,11 @@ jobs:
             echo "- Migrated account +9647700000114: temporary password Tmp${OTP}Ibs (works once; then set the new password Ibs${OTP}New)"
             echo "- New accounts you create (+9647700000101 ... +9647700000108): password Ibs${OTP}Test"
             echo "- Forgot-password test on +9647700000124: set the new password Ibs${OTP}Test2"
+            echo "- Round 2: +9647700000124 now has the password Ibs${OTP}Test2 (changed in round 1)"
+            echo "- Round 2: +9647700000101, +9647700000102, +9647700000103: password Ibs${OTP}Test"
+            echo "- Round 2: the migrated account +9647700000114's temporary password Tmp${OTP}Ibs has EXPIRED (expected refusal)"
+            echo "- Round 2: change-password test on +9647700000117: new password Ibs${OTP}New2"
+            echo "- Round 2: test coupons IBSTEST5K (5,000 off), IBSTESTDEL (free delivery, shipments), IBSTEST10 (10% shop)"
           } > briefs/test-data.md
       - name: Agent
         env:
