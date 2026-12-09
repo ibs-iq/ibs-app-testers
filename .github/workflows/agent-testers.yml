@@ -344,6 +344,9 @@ jobs:
             echo "- Round 2: the migrated account +9647700000114's temporary password Tmp${OTP}Ibs has EXPIRED (expected refusal)"
             echo "- Round 2: change-password test on +9647700000117: new password Ibs${OTP}New2"
             echo "- Round 2: test coupons IBSTEST5K (5,000 off), IBSTESTDEL (free delivery, shipments), IBSTEST10 (10% shop)"
+            echo "- Round 3: accounts +9647700000104 ... +9647700000110: password Ibs${OTP}Test"
+            echo "- Round 3: QiCard SANDBOX web test card (public, from QiCard's docs): 5213720304238582, expiry 01/32, CVV 642; 3DS code 123123"
+            echo "- Round 3: +9647700000117's password is Ibs${OTP}New2 (changed in round 2)"
           } > briefs/test-data.md
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
@@ -491,6 +494,9 @@ jobs:
             echo "- Round 2: the migrated account +9647700000114's temporary password Tmp${OTP}Ibs has EXPIRED (expected refusal)"
             echo "- Round 2: change-password test on +9647700000117: new password Ibs${OTP}New2"
             echo "- Round 2: test coupons IBSTEST5K (5,000 off), IBSTESTDEL (free delivery, shipments), IBSTEST10 (10% shop)"
+            echo "- Round 3: accounts +9647700000104 ... +9647700000110: password Ibs${OTP}Test"
+            echo "- Round 3: QiCard SANDBOX web test card (public, from QiCard's docs): 5213720304238582, expiry 01/32, CVV 642; 3DS code 123123"
+            echo "- Round 3: +9647700000117's password is Ibs${OTP}New2 (changed in round 2)"
           } > briefs/test-data.md
       - name: Agent
         env:
