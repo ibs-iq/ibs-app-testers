@@ -1374,5 +1374,117 @@
    "font_scale": 1.15,
    "theme": "light"
   }
+ },
+ {
+  "id": "rc_a1",
+  "platform": "android",
+  "profile": "مدقق جودة (1 من 4، أندرويد).",
+  "goal": "R6-RECHECK-A1: OK / STILL BROKEN with a screenshot for each, and nothing else: AT2-14 (type an Arabic digit in the change-password field: a message says English digits only; do not save), AT2-16 (switch language: the notice says what really happens, button «حسناً»; switch back), AT3-04 (wallet top-up by collector: amount empty → the message is next to the field and scrolled into view; then open the request in «طلبات الشحن» and cancel it), AT3-08 (sign out: as guest open a box code track 10028-946945-01 → says which box; then sign in again), AT3-10 (international-mail list and a request: code on one line, labels not cut), AT3-11 (warehouse: copy all → one field per line; paste it in the support chat box to check, do not send).",
+  "phone": "+9647700000102",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "rc_a2",
+  "platform": "android",
+  "profile": "مدقق جودة (2 من 4، أندرويد).",
+  "goal": "R6-RECHECK-A2: OK / STILL BROKEN with a screenshot for each, and nothing else: AT3-15 (help: WhatsApp opens the WhatsApp app or its page with 07730144442, support e-mail shown), AT4-02 (profile photo from the CAMERA: take, crop, confirm → saved and shown on home and account), AT4-03 (forgot password on +9647700000126: the send / verify buttons and the wrong-code message stay above the keyboard; stop before setting a new password), AT4-04 (with two addresses, delete the DEFAULT one that your arrived shipment uses → a warning names the shipment and the next address becomes default), AT4-11 (international mail: home pickup says documents only; +44 with UK gives no wrong warning; «المحتوى» label not broken), AT4-13 (sign-up screen errors clear when you change the number), AT4-17 («منتجان» / «متجران» wording).",
+  "phone": "+9647700000117",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "rc_a3",
+  "platform": "android",
+  "profile": "مدقق جودة (3 من 4، أندرويد): الروابط والمسودات.",
+  "goal": "R6-RECHECK-A3: OK / STILL BROKEN with a screenshot for each, and nothing else: AT5-03 (sign out; open `adb shell am start -a android.intent.action.VIEW -d \"ibs://notifications\" com.ibsiq.cargo` → «سجّل الدخول لفتح هذه الصفحة»; sign in → you land on notifications), AT5-09 (signed in, open ibs://change-password the same way → a message says the link is not available), AT5-05 (half-fill the international-mail form and a chat message, then `adb shell am force-stop com.ibsiq.cargo` and `adb shell monkey -p com.ibsiq.cargo -c android.intent.category.LAUNCHER 1` → the drafts come back), AT5-07 (sign in: the first typed password is kept), AT5-10 (addresses list refreshes when you come back to it; delete dialog names the address), AT5-11 (account tab opens at the top), AT3-05 (shipment → office pickup card: address, hours AND a map link).",
+  "phone": "+9647700000130",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "rc_live",
+  "platform": "android",
+  "profile": "زبون يتابع شحنتيه لحد ما توصل (مع موظفين بنفس الوقت).",
+  "goal": "R6-LIVE (live staff at the same time): you have 2 arrived shipments that share one delivery fee. At the START pay the FIRST from the wallet with delivery to your address; leave the second as delivery. Read and screenshot the fee text on the second shipment (it must NOT promise a free fee unless they leave together). Staff will send both on ONE delivery note within about 8 minutes and mark it delivered about 4 minutes later. Without pulling to refresh, watch «شحناتي» and the shipment pages update by themselves (check every minute with `sleep 60`, up to 20 minutes); then open «وصولات التسليم»: one note, ONE delivery fee, the prepaid shipment says «مدفوعة مسبقاً», and the amount paid in cash. Re-checks: AT5-01, AT5-02, AT5-04 (write OK / STILL BROKEN).",
+  "phone": "+9647700000127",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14 (live)",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "rc_en",
+  "platform": "ios",
+  "profile": "QA reviewer (English, iPhone).",
+  "goal": "R6-RECHECK-EN: OK / STILL BROKEN with screenshots, nothing else: AT-01 (back arrow points LEFT in the cart, notifications and every other screen), AT4-01 (your arrived shop order's remainder: a CARD option exists — go only to the QiCard page and leave), AT2-09 (the card page shows a spinner, no blank page; leaving early says the payment was not completed), AT3-01 (the statement entry of a card payment says 'by card'), AT-25 (back button and small links ≥ 44 pt), AT5-06 (home: the International Mail card is fully above the tab bar), AT5-08 (shop order delivery fee is labelled as the order's delivery fee).",
+  "phone": "+9647700000105",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "rc_se",
+  "platform": "ios",
+  "profile": "مدقق جودة (عربي، iPhone SE، خط كبير).",
+  "goal": "R6-RECHECK-SE: OK / STILL BROKEN with screenshots, nothing else: AT4-05 («طلبات مفتوحة» on the account = the number of open orders in «طلباتي»; «في الشحن» counts only bought orders), AT4-17 (plurals: «منتجان», «متجران»), AT5-06 (home card above the tab bar), AT-19 (the floating shop button never takes a tap meant for the last card or row), AT-25, AT3-19 (amounts never break «د.ع» alone).",
+  "phone": "+9647700000107",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone SE (3rd generation)",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
  }
 ]
