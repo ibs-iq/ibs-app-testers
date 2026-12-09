@@ -347,6 +347,8 @@ jobs:
             echo "- Round 3: accounts +9647700000104 ... +9647700000110: password Ibs${OTP}Test"
             echo "- Round 3: QiCard SANDBOX web test card (public, from QiCard's docs): 5213720304238582, expiry 01/32, CVV 642; 3DS code 123123"
             echo "- Round 3: +9647700000117's password is Ibs${OTP}New2 (changed in round 2)"
+            echo "- Round 4: new numbers for registration +9647700000125 ... +9647700000130 (unregistered): password Ibs${OTP}Test"
+            echo "- Round 4: test coupon IBSTESTCB = 5% cashback, shop only"
           } > briefs/test-data.md
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
@@ -497,6 +499,8 @@ jobs:
             echo "- Round 3: accounts +9647700000104 ... +9647700000110: password Ibs${OTP}Test"
             echo "- Round 3: QiCard SANDBOX web test card (public, from QiCard's docs): 5213720304238582, expiry 01/32, CVV 642; 3DS code 123123"
             echo "- Round 3: +9647700000117's password is Ibs${OTP}New2 (changed in round 2)"
+            echo "- Round 4: new numbers for registration +9647700000125 ... +9647700000130 (unregistered): password Ibs${OTP}Test"
+            echo "- Round 4: test coupon IBSTESTCB = 5% cashback, shop only"
           } > briefs/test-data.md
       - name: Agent
         env:
