@@ -350,6 +350,7 @@ jobs:
             echo "- Round 4: new numbers for registration +9647700000125 ... +9647700000130 (unregistered): password Ibs${OTP}Test"
             echo "- Round 4: test coupon IBSTESTCB = 5% cashback, shop only"
             echo "- Round 5: +9647700000129 and +9647700000130: password Ibs${OTP}Test"
+            echo "- Release round: +9647700000131 is NEW (register it, password Ibs${OTP}Test, then the forgot-password test sets Ibs${OTP}Test2); +9647700000132 and +9647700000133: password Ibs${OTP}Test"
           } > briefs/test-data.md
       - name: Emulator + agent
         uses: reactivecircus/android-emulator-runner@v2
@@ -503,6 +504,7 @@ jobs:
             echo "- Round 4: new numbers for registration +9647700000125 ... +9647700000130 (unregistered): password Ibs${OTP}Test"
             echo "- Round 4: test coupon IBSTESTCB = 5% cashback, shop only"
             echo "- Round 5: +9647700000129 and +9647700000130: password Ibs${OTP}Test"
+            echo "- Release round: +9647700000131 is NEW (register it, password Ibs${OTP}Test, then the forgot-password test sets Ibs${OTP}Test2); +9647700000132 and +9647700000133: password Ibs${OTP}Test"
           } > briefs/test-data.md
       - name: Agent
         env:
