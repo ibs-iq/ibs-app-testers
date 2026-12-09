@@ -1149,5 +1149,211 @@
    "text_size": "large",
    "theme": "light"
   }
+ },
+ {
+  "id": "link_in",
+  "platform": "android",
+  "profile": "مختبر أمان، 33 سنة، يجرب الروابط اللي توصل للزبون من برا التطبيق.",
+  "goal": "R5-S01 Deep links, SIGNED IN: sign in first. Then open each link from outside with `adb shell am start -a android.intent.action.VIEW -d \"LINK\" com.ibsiq.cargo` and screenshot what opens: ibs://shipments, ibs://wallet, ibs://notifications, ibs://shop/orders, ibs://shop/cart, ibs://offers, ibs://shipments/999999 (not yours: must show nothing of another customer), and links that must NOT open their screen: ibs://change-password, ibs://delete-account, ibs://profile, ibs://addresses/new, ibs://pay/1, ibs://shop/stores/1?url=https://example.com/evil, ibs://wallet/topup?amount=1, ibs://shipments/1/../../profile, and a very long link. Report for each: opened what, and any data or form that should not open from a link.",
+  "phone": "+9647700000130",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "link_out",
+  "platform": "android",
+  "profile": "زبون ما مسجل دخول، يضغط رابط وصله بالواتساب.",
+  "goal": "R5-S02 Deep links, SIGNED OUT (do not sign in until step 3): (1) open ibs://shipments, ibs://wallet, ibs://shop/orders and ibs://change-password with `adb shell am start -a android.intent.action.VIEW -d \"LINK\" com.ibsiq.cargo`: what does a signed-out user see? (2) open ibs://notifications, then sign in with +9647700000130 (password in test-data) from the screen that appears: do you land on notifications after signing in or on home? (3) report anything shown before sign-in that should need it.",
+  "phone": "none",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "relaunch_a",
+  "platform": "android",
+  "profile": "موظفة، 31 سنة، تطلع من التطبيق وترجعله كثير.",
+  "goal": "R5-S03 Kill and reopen (Android): use `adb shell am force-stop com.ibsiq.cargo` then `adb shell monkey -p com.ibsiq.cargo -c android.intent.category.LAUNCHER 1` to close and reopen the app at these moments, and check what is kept: (a) signed in; (b) with items in the cart; (c) in the middle of the add-address form (typed text); (d) after switching to English and to the dark theme; (e) on the card top-up page before paying; (f) in the middle of a support-chat message. Also press HOME and return after 1 minute. Report lost data, wrong screen, stuck spinners, or a crash.",
+  "phone": "+9647700000119",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "relaunch_i",
+  "platform": "ios",
+  "profile": "صاحبة متجر، 30 سنة، تسكّر التطبيق من شاشة التطبيقات.",
+  "goal": "R5-S04 Relaunch (iPhone): use `bash scripts/ios/gesture.sh relaunch` at: signed in on home; with a half-filled international-mail form; after switching language to English (and back); with the cart open; on the notifications screen. Check what is kept, which screen opens, and that no 'finish language change' notice appears without a change.",
+  "phone": "+9647700000123",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  }
+ },
+ {
+  "id": "lifecycle",
+  "platform": "android",
+  "profile": "زبون عادي، 40 سنة، يتابع شحنته لحد ما توصله.",
+  "goal": "R5-S05 Full delivery cycle with live staff: you have 2 arrived shipments. At the START choose delivery to your address for the first one and pay it from the wallet; leave the second as delivery with cash on delivery. Staff work at the same time: within about 8 minutes they hand the first to the courier and about 4 minutes later mark it delivered; about 12 minutes in the second follows. Keep checking «شحناتي», each shipment, «وصولات التسليم», the notifications and the wallet every 2 minutes (use `sleep 60` between checks) for up to 25 minutes. Report each state you saw with the time, the delivery note(s), what you owed for the cash one, and anything that did not update.",
+  "phone": "+9647700000129",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.15,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "rotate",
+  "platform": "android",
+  "profile": "يستخدم التابلت بالعرض.",
+  "goal": "R5-S06 Rotation: turn the device sideways with `adb shell settings put system accelerometer_rotation 0` then `adb shell settings put system user_rotation 1` (back: user_rotation 0). In landscape and back, check home, shipments, a shipment, the cart, a form with the keyboard open, and a dialog: does the app rotate or stay portrait, does anything break, is typed text kept after rotating?",
+  "phone": "+9647700000116",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel Tablet, Android 14",
+   "profile": "pixel_tablet",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "sync_a",
+  "platform": "android",
+  "profile": "نفس الحساب على جهازين أندرويد بنفس الوقت (هذا الأول).",
+  "goal": "R5-S07a Same account on two phones AT THE SAME TIME (another tester is on +9647700000109 now): add an address named «جهاز أ <the time you see>», then every minute for 8 minutes (use `sleep 60`) refresh the addresses list and the wallet; look for an address «جهاز ب ...» from the other phone. Then remove your own address. Report what synced and how fast.",
+  "phone": "+9647700000109",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 5, Android 12",
+   "profile": "pixel_5",
+   "android_api": 31,
+   "font_scale": 1.0,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "sync_b",
+  "platform": "android",
+  "profile": "نفس الحساب على جهازين أندرويد بنفس الوقت (هذا الثاني).",
+  "goal": "R5-S07b Same account on two phones AT THE SAME TIME (another tester is on +9647700000109 now): add an address named «جهاز ب <the time you see>», then every minute for 8 minutes (use `sleep 60`) refresh the addresses list and the wallet; look for an address «جهاز أ ...» from the other phone. Then remove your own address. Report what synced and how fast.",
+  "phone": "+9647700000109",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "checkd",
+  "platform": "android",
+  "profile": "مدقق جودة، يعيد فحص الإصلاحات على أندرويد.",
+  "goal": "R5-RECHECK-AR (Arabic, Android): OK / STILL BROKEN with a screenshot for: AT-25 (44 dp targets), AT-12 (save buttons never under the keyboard), AT2-14 (Arabic digits in a password are said), AT-19, AT-21, AT2-16, AT3-04 (top-up request page and cancel), AT3-05 (office card with map link), AT3-07 (shared fee names the shipment), AT3-08 (guest notes; box code says which box), AT3-09 (notification numbers), AT3-10, AT3-11 (warehouse copy one field per line), AT3-15 (WhatsApp app, support e-mail), AT4-02 (profile photo from the CAMERA is saved), AT4-03 (sign-up buttons above the keyboard: use forgot-password on +9647700000127 if it is registered, otherwise just check the first step without sending), AT4-04 (deleting an address used by a shipment warns), AT4-09 (notification settings screen), AT4-10 (guest calculator card: sign out first, then sign in again), AT4-11, AT4-12 (search counts, sort), AT4-13, AT4-16, AT4-17.",
+  "phone": "+9647700000102",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14, font 1.15",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.15,
+   "theme": "light"
+  }
+ },
+ {
+  "id": "checken4",
+  "platform": "ios",
+  "profile": "QA reviewer, re-checks the English app on iPhone.",
+  "goal": "R5-RECHECK-EN (English, iPhone): OK / STILL BROKEN with screenshots: AT2-09 / AT4-14 (card page: spinner while it opens, a dialog when you leave early), AT4-01 (your arrived shop order: the remainder can be paid by card — go only until the QiCard page, then leave), AT-12, AT-25, AT3-01, AT4-06 (cashback caption), AT4-07 (statement period filters the list; an entry opens a details sheet), AT4-08 (paste https://example.com/x: 'not supported, message us' with a chat button; amzn.to link).",
+  "phone": "+9647700000105",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "dark"
+  }
+ },
+ {
+  "id": "checkse2",
+  "platform": "ios",
+  "profile": "مدقق جودة، يعيد الفحص على أصغر آيفون بالعربي.",
+  "goal": "R5-RECHECK-SE (Arabic, iPhone SE, large text): OK / STILL BROKEN: AT-19 (the floating shop button never catches a tap meant for the last card), AT3-03 (cart summary folded, list scrolls: add one Amazon product by link if needed, do not order), AT3-14 / AT4-05 (order pages: one clear stage and next step, «إجمالي المشتريات» = sum of order totals, open orders count matches the list), AT4-15 (an item whose price cannot be read opens the add sheet with a message), AT-25, AT3-19 / AT4-16 (amounts never break «د.ع» alone, ranges like 18–25 in the right order).",
+  "phone": "+9647700000107",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone SE (3rd generation)",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  }
  }
 ]
