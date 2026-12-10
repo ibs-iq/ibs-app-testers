@@ -1857,5 +1857,79 @@
    "theme": "light"
   },
   "goal": "R9-RECHECK-I: OK / STILL BROKEN with screenshots: AT8-01 (very first screen after launch: no 'sign in to open the page you asked for' hint), AT8-02 (Addresses: delete your address — a dialog must explain why it cannot be deleted, with an OK button; do NOT force anything), AT-25 (cart: 'Add a note to the order' ≥ 44 pt high; inside a store 'Exit the store' ≥ 44 wide), AT8-03 (cart top line 'Delivery time…' fully readable, wrapped not cut)."
+ },
+ {
+  "id": "rc10_i1",
+  "platform": "ios",
+  "profile": "زبون هاتفه بالعربي ويحوّل التطبيق للإنكليزي.",
+  "phone": "+9647700000123",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  },
+  "goal": "R10-RECHECK: OK / STILL BROKEN with screenshots: RC-01 (in the app switch the language to English — accept any restart message; then open Addresses, Notifications, Help, a shipment, Profile: the back button must be on the LEFT and lines like 'Details: …' read left-to-right), RC-12 (Profile shows your saved address), then switch back to Arabic and check the back button is on the right again."
+ },
+ {
+  "id": "rc10_i2",
+  "platform": "ios",
+  "profile": "English customer who paid by card.",
+  "phone": "+9647700000132",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Plus",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  },
+  "goal": "R10-RECHECK: AT3-01 — open Wallet → statement: your card payment entries (top-up by card and the shipment payment) must say by card in English (no Arabic note). Also RC-11 small check: inner pages (Notifications, Help, Conversations) have a title. Report OK / STILL BROKEN with screenshots."
+ },
+ {
+  "id": "rc10_a1",
+  "platform": "android",
+  "profile": "زبونة تستعمل الكوبونات.",
+  "phone": "+9647700000108",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "R10-RECHECK: RC-02 (open the EXPIRED order S-5055: no usable coupon box, or a clear refusal — no «كوبون مطبّق» with 0 discount), RC-11 (on your NEWEST priced order: try a wrong code, then IBSTEST5K: discount line and total drop; pay the deposit from the wallet; check the wallet moved by the shown amount), RC-07 (the pay dialog shows your balance before and after), RC-04 (store price bar wording in any store). OK / STILL BROKEN with screenshots."
+ },
+ {
+  "id": "rc10_a2",
+  "platform": "android",
+  "profile": "زبونة ترسل بريداً وتشحن المحفظة.",
+  "phone": "+9647700000119",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.15,
+   "theme": "light"
+  },
+  "goal": "R10-RECHECK: RC-03 (International mail new request: leave one field empty and press send — the screen must move to the wrong field with a message; the only office is chosen by itself; then complete and send), RC-05 (wallet top-up by bank transfer 10,000 with a gallery image: a success message, and Back goes to the list not the form), RC-06 (cart: choose a store, leave the cart and come back — the same store stays chosen; do not pay). OK / STILL BROKEN with screenshots."
  }
 ]
