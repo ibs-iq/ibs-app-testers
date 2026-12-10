@@ -1931,5 +1931,61 @@
    "theme": "light"
   },
   "goal": "R10-RECHECK: RC-03 (International mail new request: leave one field empty and press send — the screen must move to the wrong field with a message; the only office is chosen by itself; then complete and send), RC-05 (wallet top-up by bank transfer 10,000 with a gallery image: a success message, and Back goes to the list not the form), RC-06 (cart: choose a store, leave the cart and come back — the same store stays chosen; do not pay). OK / STILL BROKEN with screenshots."
+ },
+ {
+  "id": "rc11_i",
+  "platform": "ios",
+  "profile": "زبون هاتفه بالعربي ويحوّل التطبيق للإنكليزي.",
+  "phone": "+9647700000123",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  },
+  "goal": "R11-RECHECK: RC-01 — switch the app language to English (accept any restart message); open Addresses, Notifications, Help, My details: the Back button must be at the top LEFT. Then switch back to Arabic: Back at the top right. OK / STILL BROKEN with screenshots and the Back button x position."
+ },
+ {
+  "id": "rc11_a1",
+  "platform": "android",
+  "profile": "زبونة تستعمل الكوبونات.",
+  "phone": "+9647700000108",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "R11-RECHECK: R10-01 — on your NEWEST priced order tap the coupon field: while the keyboard is open the pay bar must not cover the field or «تطبيق»; apply IBSTEST5K and pay the deposit from the wallet, check the wallet moved by the shown amount. Also: the coupon field placeholder is Arabic; expired order S-5055 shows «منتهية» and no «العربون المطلوب». OK / STILL BROKEN with screenshots."
+ },
+ {
+  "id": "rc11_a2",
+  "platform": "android",
+  "profile": "زبونة ترسل بريداً دولياً.",
+  "phone": "+9647700000119",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.15,
+   "theme": "light"
+  },
+  "goal": "R11-RECHECK: RC-03 — International mail new request, office handover: (a) everything empty → press send: the screen goes to the FIRST missing field (receiver section), fully visible under the header, with its message; (b) fill all but the contents description → send: the description field fully visible; then fill and send. OK / STILL BROKEN with screenshots."
  }
 ]
