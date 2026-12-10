@@ -82,7 +82,7 @@ app's texts exactly as shown (Arabic included).
    `{"score": 7, "scenario": "S04", "completed": true, "issues": [{"title": "...", "severity": "major", "screen": "...", "screens": ["05", "06"]}]}`
 
 ## Rounds 2 to 8 and the release round (9-12-2026)
-- Your goal starts with R2- ... R8- or RC-. Some goals also say "Re-check AT-xx": these are fixes of round 1. For each one write a
+- Your goal starts with R2- ... R9- or RC-. Some goals also say "Re-check AT-xx": these are fixes of round 1. For each one write a
   line in the report: `AT-xx: OK` or `AT-xx: STILL BROKEN — what you saw`, with the screenshot number.
 - In findings.json add `"rechecks": {"AT-05": "ok", "AT-06": "broken"}` for the AT ids your goal names.
 - The test data of rounds 2 to 5 is at the end of briefs/test-data.md.

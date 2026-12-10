@@ -1820,5 +1820,42 @@
    "font_scale": 1.0,
    "theme": "light"
   }
+ },
+ {
+  "id": "rc9_a",
+  "platform": "android",
+  "profile": "مدقق جودة (أندرويد).",
+  "phone": "+9647700000102",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "R9-RECHECK-A: OK / STILL BROKEN with a screenshot, nothing else: AT8-01 (the very first screen after launch: NO «سجّل الدخول لفتح الصفحة التي طلبتها» hint; screenshot it before touching anything), AT-25 (collector confirm sheet: close button ≥ 44dp — open «اطلب مندوب», fill 50,000, then press «رجوع», do NOT confirm; any SHEIN/Trendyol store: «الخروج من المتجر» ≥ 44dp)."
+ },
+ {
+  "id": "rc9_i",
+  "platform": "ios",
+  "profile": "QA reviewer (English, iPhone SE).",
+  "phone": "+9647700000104",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone SE (3rd generation)",
+   "ios": 18,
+   "text_size": "large",
+   "theme": "light"
+  },
+  "goal": "R9-RECHECK-I: OK / STILL BROKEN with screenshots: AT8-01 (very first screen after launch: no 'sign in to open the page you asked for' hint), AT8-02 (Addresses: delete your address — a dialog must explain why it cannot be deleted, with an OK button; do NOT force anything), AT-25 (cart: 'Add a note to the order' ≥ 44 pt high; inside a store 'Exit the store' ≥ 44 wide), AT8-03 (cart top line 'Delivery time…' fully readable, wrapped not cut)."
  }
 ]
