@@ -1807,7 +1807,7 @@
   "platform": "android",
   "profile": "زبون يتابع التوصيل (موظفين حيين).",
   "goal": "RC-12 Live delivery: you have 2 arrived shipments sharing one delivery fee. At the start pay the first from the wallet with delivery; leave the second as delivery. Staff will put both on one delivery note within about 8 minutes and deliver it about 4 minutes later. Check every minute (`sleep 60`, up to 20 minutes) that «شحناتي» updates by itself; then «وصولات التسليم»: one note, one fee, prepaid line «مدفوعة مسبقاً», cash amount.",
-  "phone": "+9647700000133",
+  "phone": "+9647700000134",
   "locale": "ar-IQ",
   "geo": [
    33.3152,
