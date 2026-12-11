@@ -1987,5 +1987,99 @@
    "theme": "light"
   },
   "goal": "R11-RECHECK: RC-03 — International mail new request, office handover: (a) everything empty → press send: the screen goes to the FIRST missing field (receiver section), fully visible under the header, with its message; (b) fill all but the contents description → send: the description field fully visible; then fill and send. OK / STILL BROKEN with screenshots."
+ },
+ {
+  "id": "pc1",
+  "platform": "android",
+  "profile": "زبون يتسوق من المتاجر العالمية.",
+  "phone": "+9647700000110",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-AMAZON: App in Arabic. «تسوق الآن» → Amazon: the site must open in ARABIC (after at most one reload). Open any product: the store's yellow add bar shows its words (e.g. «أضف لسلة IBS»), no empty yellow box, no Arabic «اشترِ الآن» left from Amazon. Add the product to the IBS cart: price on the bar = price in the cart. Report OK / BROKEN with screenshots for each point."
+ },
+ {
+  "id": "pc2",
+  "platform": "android",
+  "profile": "زبون يتسوق من المتاجر العالمية.",
+  "phone": "+9647700000113",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-FIND-BUTTON: «تسوق الآن» → Zara, open a product, choose a size: on the app's bar press «أين زر الإضافة؟» — the page must scroll to its own «أضف لسلة IBS» button and outline it. Add it. Then do the same in H&M and Trendyol (add one product each). On a page with no product (store home) press «أين زر الإضافة؟»: a short message saying what to do. Check cart lines and prices."
+ },
+ {
+  "id": "pc3",
+  "platform": "android",
+  "profile": "زبون يتسوق من المتاجر العالمية.",
+  "phone": "+9647700000107",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 6, Android 13",
+   "profile": "pixel_6",
+   "android_api": 33,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-PASTE-CHECKOUT: «تسوق الآن» → paste a product link into the link box (use https://www.trendyol.com/en/ or any Trendyol product URL you find in the Trendyol store) while the keyboard is open: the cart reminder must not float in an empty band above the keyboard. Then add a product, go to the cart, confirm the order paying the deposit from the wallet; check the wallet moved by the shown deposit."
+ },
+ {
+  "id": "pc5",
+  "platform": "android",
+  "profile": "زبون يتسوق من المتاجر العالمية.",
+  "phone": "+9647700000104",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-ORDER-JOURNEY: open «طلبات مفتوحة» / your shop orders, open S-5054 (arrived): each item must show its parcel's step (e.g. «في مخزن بغداد»), consistent with the order's top line — no «في مخزننا الدولي» on an item that is already in Baghdad; the order history shows the parcel milestones (left for Iraq, reached Baghdad warehouse). Open your other orders too and report any mismatch between the top, the items and the history."
+ },
+ {
+  "id": "pc4",
+  "platform": "ios",
+  "profile": "English shopper.",
+  "phone": "+9647700000103",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  },
+  "goal": "PC-STORES-EN: app in English. Shop Now → Amazon (should stay English), AliExpress, Nike: open a product in each, use 'Where is the add button?' once, add one product from each to the IBS cart. Check: the add buttons have words, prices on the bar = cart, nothing in Arabic on the app's own bars. Do not pay."
  }
 ]

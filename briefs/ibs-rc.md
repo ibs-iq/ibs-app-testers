@@ -82,7 +82,7 @@ app's texts exactly as shown (Arabic included).
    `{"score": 7, "scenario": "S04", "completed": true, "issues": [{"title": "...", "severity": "major", "screen": "...", "screens": ["05", "06"]}]}`
 
 ## Rounds 2 to 8 and the release round (9-12-2026)
-- Your goal starts with R2- ... R11- or RC-. Some goals also say "Re-check AT-xx": these are fixes of round 1. For each one write a
+- Your goal starts with R2- ... R11-, RC- or PC-. Some goals also say "Re-check AT-xx": these are fixes of round 1. For each one write a
   line in the report: `AT-xx: OK` or `AT-xx: STILL BROKEN — what you saw`, with the screenshot number.
 - In findings.json add `"rechecks": {"AT-05": "ok", "AT-06": "broken"}` for the AT ids your goal names.
 - The test data of rounds 2 to 5 is at the end of briefs/test-data.md.
@@ -94,3 +94,4 @@ app's texts exactly as shown (Arabic included).
 - Round 5: waiting goals (live staff, two phones) use `sleep 60` between checks; keep the 60-action budget for real actions, waits do not count.
 - Rounds 6 and 7 are RE-CHECK rounds: check only the ids your goal lists, one line each in the report and in "rechecks". Do not explore elsewhere.
 - RC- goals are the release-candidate round: do the flow end to end; report every problem, small ones too, as in round 1.
+- PC- goals check the fixes from the owner's real-phone check: report OK / BROKEN per point with screenshots, plus any other problem you meet on the way.
