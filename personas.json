@@ -2081,5 +2081,61 @@
    "theme": "light"
   },
   "goal": "PC-STORES-EN: app in English. Shop Now → Amazon (should stay English), AliExpress, Nike: open a product in each, use 'Where is the add button?' once, add one product from each to the IBS cart. Check: the add buttons have words, prices on the bar = cart, nothing in Arabic on the app's own bars. Do not pay."
+ },
+ {
+  "id": "pc6",
+  "platform": "android",
+  "profile": "زبونة تتسوق من ترنديول وزارا.",
+  "phone": "+9647700000113",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 7, Android 14",
+   "profile": "pixel_7",
+   "android_api": 34,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-RECHECK-A: OK / BROKEN with screenshots: PC-01 Trendyol product page — no IBS text written over the store's discount badge; «أين زر الإضافة؟» outlines the real orange «أضف إلى سلة IBS» button (a ring shows even when it is already on screen); add one item. Then Zara product: press «أين زر الإضافة؟» while the button is already visible — a ring must show. Do not pay."
+ },
+ {
+  "id": "pc7",
+  "platform": "android",
+  "profile": "زبون يتابع طلب تسوق.",
+  "phone": "+9647700000104",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-RECHECK-B: OK / BROKEN with screenshots: PC-04 shop order S-5054 — the «حالة الشراء والشحن» card says where the parcel is now (Baghdad warehouse / ready for delivery), consistent with the top line and the items. PC-07 — «عرض الشحنة»: the parcel page shows no extra delivery fee (0 / nothing to pay), the order already carries delivery 4,000. If the app opens in English, switch it to Arabic first."
+ },
+ {
+  "id": "pc8",
+  "platform": "ios",
+  "profile": "English shopper.",
+  "phone": "+9647700000103",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  },
+  "goal": "PC-RECHECK-C (app in English): OK / BROKEN with screenshots: PC-02 Shop Now → AliExpress: it loads, or within ~15-20 s a banner with 'Try again' appears (no endless spinner). PC-05: Nike, Adidas, Trendyol, Namshi, Sephora open on their ENGLISH pages (just open each store home, one screenshot each). Do not pay."
  }
 ]
