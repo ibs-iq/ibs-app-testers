@@ -2137,5 +2137,42 @@
    "theme": "light"
   },
   "goal": "PC-RECHECK-C (app in English): OK / BROKEN with screenshots: PC-02 Shop Now → AliExpress: it loads, or within ~15-20 s a banner with 'Try again' appears (no endless spinner). PC-05: Nike, Adidas, Trendyol, Namshi, Sephora open on their ENGLISH pages (just open each store home, one screenshot each). Do not pay."
+ },
+ {
+  "id": "pc9",
+  "platform": "android",
+  "profile": "زبون يتابع طلب تسوق.",
+  "phone": "+9647700000104",
+  "locale": "ar-IQ",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "name": "Pixel 8, Android 15",
+   "profile": "pixel_8",
+   "android_api": 35,
+   "font_scale": 1.0,
+   "theme": "light"
+  },
+  "goal": "PC-RECHECK-D: OK / BROKEN with screenshots: order S-5054 → «عرض الشحنة»: the address card(s) show NO delivery price (no 5,000), fees 0, nothing to pay. If the app opens in English, switch to Arabic first."
+ },
+ {
+  "id": "pc10",
+  "platform": "ios",
+  "profile": "English shopper.",
+  "phone": "+9647700000103",
+  "locale": "en-US",
+  "geo": [
+   33.3152,
+   44.3661
+  ],
+  "device": {
+   "simulator": "iPhone 16 Pro",
+   "ios": 18,
+   "text_size": "medium",
+   "theme": "light"
+  },
+  "goal": "PC-RECHECK-E (app in English): Shop Now → AliExpress, press 'Got it', wait up to 40 s with screenshots every 10 s: OK if the page loads OR a banner with 'Try again' appears; BROKEN if it stays white with no banner. Press 'Try again' once and report what happens. Do not pay."
  }
 ]
